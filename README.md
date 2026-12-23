@@ -48,7 +48,7 @@ A high-performance, GPU-accelerated 3D N-body astrophysics simulator written in 
 * `cupy` *(optional, GPU acceleration)* — CUDA kernels matching your installed CUDA version (e.g., `cupy-cuda12x`)
 
 
-## Notes on improvment
+## Notes on improvement
 Personally I am not satisfied by this version especially in regards to planetary collision part which could use improvements.
 
 Also have temporarily added a frictional force just to decrease the revolutions of the planets formed due to their angular momentum increasing to such high values that cause them to start braking appart.
